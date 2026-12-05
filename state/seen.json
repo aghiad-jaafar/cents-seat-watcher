@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T17:56:45.360Z",
+  "updatedAt": "2026-12-05T00:18:18.092Z",
   "lastHeartbeatAt": "2026-12-04T17:56:45.360Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -16,7 +16,7 @@
           "availability": "OPEN_LIMITED",
           "seats": 4,
           "lastSeats": 4,
-          "lastSeatsOn": "2026-12-04"
+          "lastSeatsOn": "2026-12-05"
         },
         "CENT@HOME|Sapienza Università di Roma|ROMA|17/12/2026": {
           "availability": "FULL",
@@ -49,16 +49,16 @@
           "lastSeatsOn": null
         },
         "CENT@UNI|Politecnico di Torino|TORINO|12/01/2027": {
-          "availability": "FULL",
-          "seats": null,
-          "lastSeats": 8,
-          "lastSeatsOn": "2026-11-06"
+          "availability": "OPEN_LIMITED",
+          "seats": 1,
+          "lastSeats": 1,
+          "lastSeatsOn": "2026-12-05"
         },
         "CENT@UNI|Politecnico di Torino|TASHKENT|12/01/2027": {
-          "availability": "OPEN",
-          "seats": 36,
-          "lastSeats": 36,
-          "lastSeatsOn": "2026-12-04"
+          "availability": "OPEN_LIMITED",
+          "seats": 10,
+          "lastSeats": 10,
+          "lastSeatsOn": "2026-12-05"
         }
       },
       "dates": [
