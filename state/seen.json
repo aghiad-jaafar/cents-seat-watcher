@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T13:30:47.504Z",
+  "updatedAt": "2026-12-17T18:36:15.005Z",
   "lastHeartbeatAt": "2026-12-17T13:30:47.504Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -20,13 +20,13 @@
         },
         "CENT@HOME|Sapienza Università di Roma|ROMA|17/12/2026": {
           "availability": "EXPIRED",
-          "seats": 0,
+          "seats": 9,
           "lastSeats": null,
           "lastSeatsOn": null
         },
         "CENT@HOME|Politecnico di Milano|MILANO|17/12/2026": {
           "availability": "EXPIRED",
-          "seats": 0,
+          "seats": 23,
           "lastSeats": 22,
           "lastSeatsOn": "2026-12-10"
         },
@@ -38,7 +38,7 @@
         },
         "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|17/12/2026": {
           "availability": "EXPIRED",
-          "seats": 0,
+          "seats": 1,
           "lastSeats": null,
           "lastSeatsOn": null
         },
