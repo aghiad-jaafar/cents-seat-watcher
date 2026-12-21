@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T09:46:10.150Z",
-  "lastHeartbeatAt": "2026-12-20T17:47:17.767Z",
+  "updatedAt": "2026-12-21T19:30:52.386Z",
+  "lastHeartbeatAt": "2026-12-21T19:30:52.386Z",
   "consecutiveFailures": 0,
   "calendars": {
     "CEnT-S": {
@@ -29,6 +29,12 @@
           "seats": null,
           "lastSeats": 120,
           "lastSeatsOn": "2026-12-21"
+        },
+        "CENT@UNI|Università Degli Studi Di Napoli Federico II|NAPOLI|12/01/2027": {
+          "availability": "FULL",
+          "seats": null,
+          "lastSeats": null,
+          "lastSeatsOn": null
         },
         "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|12/01/2027": {
           "availability": "FULL",
