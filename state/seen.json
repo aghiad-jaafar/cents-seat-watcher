@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T08:00:36.730Z",
+  "updatedAt": "2026-12-22T15:33:47.963Z",
   "lastHeartbeatAt": "2026-12-21T19:30:52.386Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -13,6 +13,12 @@
           "lastSeatsOn": null
         },
         "CENT@HOME|Politecnico di Milano|MILANO|12/01/2027": {
+          "availability": "NOT_OPEN",
+          "seats": null,
+          "lastSeats": null,
+          "lastSeatsOn": null
+        },
+        "CENT@HOME|Università degli studi di Padova|PADOVA|12/01/2027": {
           "availability": "FULL",
           "seats": null,
           "lastSeats": null,
